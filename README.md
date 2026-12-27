@@ -40,3 +40,11 @@ JtagOverUARTMux#(
     .i_tdo()
 );
 ```
+
+# LICENSE
+
+This is licensed under the [BSD 3-Clause License](LICENSE).
+
+## AI Assistance
+
+- `Makefile`, `joum.c` and `joum.py` were generated with AI assistance.
