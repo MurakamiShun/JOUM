@@ -730,7 +730,7 @@ int main(int argc, char **argv)
     printf("[*] OpenOCD TCP port : 127.0.0.1:%u\n", tcp_port);
     printf("[*] JTAG flush size  : %zu bytes\n", jtag_flush_size);
     printf("[*] TX queue capacity: %u messages\n", TX_QUEUE_CAP);
-    printf("[*] Console PTY      : %s  (例: picocom %s)\n", pty_name, pty_name);
+    printf("[*] Console PTY      : %s  (eg: picocom %s)\n", pty_name, pty_name);
     fflush(stdout);
 
     /* Initialize the FPGA channel before either worker starts. */
