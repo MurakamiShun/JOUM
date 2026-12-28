@@ -1,6 +1,11 @@
 [project]
 name = "JOUM"
 version = "0.1.0"
+repository = "https://github.com/MurakamiShun/JOUM"
+license     = "BSD-3-Clause"
+description = "JTAG Over UART Multiplexer"
+categories = ["tooling", "peripheral"]
+
 [build]
 sources = ["."]
 target = {type = "directory", path = "target"}
