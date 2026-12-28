@@ -1,7 +1,9 @@
 # JOUM
 JTAG Over UART Multiplexer
 
-### command line help
+Multiplexes OpenOCD remote_bitbang JTAG traffic and a UART console over a single serial line.
+
+### server command line help
 ```
 Usage: ./joum SERIAL_DEVICE [options]
   SERIAL_DEVICE               Required serial device (e.g. /dev/ttyUSB1)

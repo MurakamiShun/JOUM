@@ -1,0 +1,9 @@
+# Build output
+.build/
+/target
+/dependencies
+*.f
+*.lock
+
+joum
+*.o

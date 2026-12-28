@@ -1,6 +1,6 @@
 module JtagOverUARTMux#(
     parameter SYS_CLK = 50_000_000,
-    parameter BAUD_RATE = 115200,
+    parameter BAUD_RATE = 115_200,
     parameter BAUD_RATE_CH0 = BAUD_RATE
 )(
     input logic i_sys_clk,
